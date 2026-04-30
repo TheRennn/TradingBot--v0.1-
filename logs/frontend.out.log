@@ -1,0 +1,17 @@
+
+> rein-trading-dashboard@0.1.0 dev
+> next dev --port 3000
+
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://26.31.20.82:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 4s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.3s (665 modules)
+ GET / 200 in 30001ms
+ GET / 200 in 13610ms
+ GET / 200 in 489ms
+[?25h

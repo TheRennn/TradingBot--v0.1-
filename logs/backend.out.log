@@ -1,0 +1,14 @@
+INFO:     127.0.0.1:51900 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51904 - "GET /api/v1/trading/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51946 - "GET /api/v1/trading/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51974 - "GET /api/v1/trading/paper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51976 - "GET /api/v1/trading/paper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51975 - "GET /api/v1/trading/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51973 - "GET /api/v1/trading/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51904 - "GET /api/v1/analytics/asset?symbol=AAPL&include_intraday=true&force_refresh=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51972 - "GET /api/v1/analytics/asset?symbol=AAPL&include_intraday=true&force_refresh=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51904 - "GET /api/v1/trading/watchlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51972 - "GET /api/v1/trading/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51984 - "GET /api/v1/analytics/asset?symbol=AAPL&include_intraday=true&force_refresh=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51985 - "GET /api/v1/trading/paper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51992 - "GET /api/v1/analytics/asset?symbol=AAPL&include_intraday=true&force_refresh=false HTTP/1.1" 200 OK
